@@ -1,8 +1,8 @@
 # Ggez Template
 
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![GitHub Release](https://img.shields.io/github/v/release/hayesHowYaDoin/ggez-template)](https://github.com/hayesHowYaDoin/ggez-template/releases)
-[![CI](https://github.com/hayesHowYaDoin/ggez-template/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/hayesHowYaDoin/ggez-template/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/hayesHowYaDoin/ggez_template)](https://github.com/hayesHowYaDoin/ggez_template/releases)
+[![CI](https://github.com/hayesHowYaDoin/ggez_template/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/hayesHowYaDoin/ggez_template/actions/workflows/ci.yml)
 
 This template serves as the simplest possible starting point for a [ggez][1]
 project.

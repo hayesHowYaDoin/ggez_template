@@ -1,6 +1,6 @@
-use ggez::{Context, ContextBuilder, GameResult};
-use ggez::graphics::{self, Color};
 use ggez::event::{self, EventHandler};
+use ggez::graphics::{self, Color};
+use ggez::{Context, ContextBuilder, GameResult};
 
 fn main() {
     // Make a Context.
@@ -37,7 +37,7 @@ impl EventHandler for MyGame {
     }
 
     fn draw(&mut self, ctx: &mut Context) -> GameResult {
-        let mut canvas = graphics::Canvas::from_frame(ctx, Color::WHITE);
+        let canvas = graphics::Canvas::from_frame(ctx, Color::WHITE);
         // Draw code here...
         canvas.finish(ctx)
     }
